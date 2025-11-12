@@ -228,3 +228,30 @@ You should see YOLO-enriched traffic records (vehicle detections, timestamps, fr
 * **Postgres (TimescaleDB)** – Time-series analytics
 * **Delta Lake** – Storage for incremental and versioned data
 * **Docker Compose** – Container orchestration
+
+---
+
+## 🎥 Project Demo — Smart Urban Traffic Intelligence System
+
+Watch the full walkthrough on **Loom**:  
+🔗 [https://www.loom.com/share/80f969e601b946a88ff2b87bde608304](https://www.loom.com/share/80f969e601b946a88ff2b87bde608304)
+
+[![Watch the demo on Loom](https://cdn.loom.com/sessions/thumbnails/80f969e601b946a88ff2b87bde608304-with-play.gif)](https://www.loom.com/share/80f969e601b946a88ff2b87bde608304)
+
+### 🕒 Chapters
+- `00:00` — Introduction & Project Overview  
+- `00:48` — Running Docker Compose (Kafka, Spark, Airflow, Hadoop)  
+- `02:10` — Setting up HDFS folders & permissions  
+- `04:25` — Creating Kafka topic and schema registry setup  
+- `06:05` — Running Kafka producer (`stream_metadata_kafka_1.py`)  
+- `09:20` — Spark Streaming with YOLO enrichment (`yolo_enrichment_sparkStreaming_2.py`)  
+- `13:15` — Airflow DAG trigger (`transformation_spark_3.py`)  
+- `15:40` — Aggregated parquet results verification  
+- `17:05` — Viewing data in Postgres/TimescaleDB  
+- `18:20` — Closing summary and next steps  
+
+---
+
+> 📝 *This demo walks through the entire end-to-end data engineering pipeline — from capturing CCTV frames to YOLO-based enrichment, streaming through Kafka and Spark, orchestration in Airflow, and final analytics in TimescaleDB.*
+
+---
