@@ -1,0 +1,14 @@
+drop table traffic_metadata;
+
+create table traffic_metadata
+(timestamp timestamp with time zone,
+camera_id text,
+location text,
+vehicle_count integer,
+vehicle_type text[],
+anomaly boolean,
+hdfs_path text,
+extracted_date date
+);
+
+select create_hypertable ('traffic_metadata','timestamp');

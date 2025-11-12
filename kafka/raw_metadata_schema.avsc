@@ -1,0 +1,11 @@
+{
+ "namespace" : "com.example",
+ "type" : "record",
+ "name" : "RawMetadata",
+ "fields":[
+     {"name" : "timestamp", "type" : "string"},
+     {"name" : "camera_id", "type" : "string"},
+     {"name" : "location", "type" : "string"},
+     {"name" : "hdfs_path", "type" : "string"}
+     ]
+ }

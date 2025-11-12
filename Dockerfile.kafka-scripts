@@ -1,0 +1,20 @@
+# Use Python 3.8 slim as base
+FROM python:3.8-slim
+
+WORKDIR /app
+
+# OS dependencies
+RUN apt-get update && \
+    apt-get install -y libgl1 libglib2.0-0 libsm6 libxrender1 libxext6 wget curl && \
+    rm -rf /var/lib/apt/lists/*
+
+# Upgrade pip and install Kafka + Avro Python packages compatible with Python 3.8
+RUN pip install --upgrade pip && \
+    pip install --no-cache-dir \
+    confluent-kafka[avro]==2.1.2 \
+    fastavro==1.7.3 \
+    avro-python3==1.10.2
+
+# Default command
+ENTRYPOINT ["python"]
+CMD ["stream_metadata_kafka_1.py"]

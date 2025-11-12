@@ -1,0 +1,10 @@
+FROM apache/airflow:3.0.2-python3.11
+
+USER root
+
+# Install system dependencies needed by OpenCV
+RUN apt-get update && apt-get install -y libgl1 libglib2.0-0 libsm6 libxrender1 libxext6
+
+USER airflow
+#RUN pip install --upgrade pip setuptools wheel
+#RUN pip install pandas==2.1.4 numpy==1.24.4 confluent-kafka kafka-python opencv-python
